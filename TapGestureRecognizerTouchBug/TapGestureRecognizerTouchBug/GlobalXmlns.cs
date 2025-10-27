@@ -1,0 +1,2 @@
+[assembly: XmlnsDefinition("http://schemas.microsoft.com/dotnet/maui/global", "TapGestureRecognizerTouchBug")]
+[assembly: XmlnsDefinition("http://schemas.microsoft.com/dotnet/maui/global", "TapGestureRecognizerTouchBug.Pages")]
