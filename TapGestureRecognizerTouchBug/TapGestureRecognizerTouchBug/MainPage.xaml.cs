@@ -7,6 +7,17 @@ public partial class MainPage : ContentPage
     public MainPage()
     {
         InitializeComponent();
+        
+#if ANDROID
+        Loaded += (_, _) =>
+        {
+            if (Label.Handler?.PlatformView is Android.Views.View labelAndroid)
+            {
+                DisplayAlert("Label", "Initialized", "Ok");
+                labelAndroid.Touch += (_, e) => e.Handled = false;
+            }
+        };
+#endif
     }
 
     private void OnCounterClicked(object? sender, EventArgs e)
